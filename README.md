@@ -42,7 +42,6 @@ The age input accepts 10–100; scores are withheld outside the original 28–77
 Fixes Altair alias shadowing, adds explicit chart sizing and model comparison labels, expands methodology and clarifies score bands. Browser verification remains pending.
 
 
-## 📸 Application Screenshots
 <h2>📸 Application Screenshots</h2>
 
 <table>
@@ -50,6 +49,10 @@ Fixes Altair alias shadowing, adds explicit chart sizing and model comparison la
     <td align="center">
       <b>Interactive Dashboard</b>
       <img src="screenshots/dashboard.png" width="100%">
+    </td>
+    <td align="center">
+      <b>Prediction Dashboard</b>
+      <img src="screenshots/prediction.png" width="100%">
     </td>
     <td align="center">
       <b>Prediction Results</b>
@@ -62,8 +65,19 @@ Fixes Altair alias shadowing, adds explicit chart sizing and model comparison la
       <img src="screenshots/evaluation.png" width="100%">
     </td>
     <td align="center">
+      <b>Data Intelligence Dashboard</b>
+      <img src="screenshots/data.png" width="100%">
+    </td>
+    <td align="center">
       <b>Explainability</b>
       <img src="screenshots/explainability.png" width="100%">
+    </td>
+  </tr>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>System Architecture</b>
+      <img src="screenshots/architecture.png" width="100%">
     </td>
   </tr>
 </table>
