@@ -65,3 +65,29 @@ Fixes Altair alias shadowing, adds explicit chart sizing and model comparison la
 ### 7. System Architecture
 ![Architecture](screenshots/architecture.png)
 
+
+<h2>📸 Application Screenshots</h2>
+
+<table>
+  <tr>
+    <td align="center">
+      <b>Interactive Dashboard</b>
+      <img src="screenshots/dashboard.png" width="100%">
+    </td>
+    <td align="center">
+      <b>Prediction Results</b>
+      <img src="screenshots/result.png" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>ML Model Evaluation</b>
+      <img src="screenshots/evaluation.png" width="100%">
+    </td>
+    <td align="center">
+      <b>Explainability</b>
+      <img src="screenshots/explainability.png" width="100%">
+    </td>
+  </tr>
+</table>
+
