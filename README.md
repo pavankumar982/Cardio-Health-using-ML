@@ -43,29 +43,6 @@ Fixes Altair alias shadowing, adds explicit chart sizing and model comparison la
 
 
 ## 📸 Application Screenshots
-
-### 1. Interactive Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### 2. Heart Disease Classification
-![Prediction](screenshots/prediction.png)
-
-### 3. Prediction Results
-![Results](screenshots/result.png)
-
-### 4. ML Model Evaluation
-![Model Evaluation](screenshots/evaluation.png)
-
-### 5. Data Intelligence
-![Data Intelligence](screenshots/data.png)
-
-### 6. Explainable Machine Learning
-![Explainability](screenshots/explainability.png)
-
-### 7. System Architecture
-![Architecture](screenshots/architecture.png)
-
-
 <h2>📸 Application Screenshots</h2>
 
 <table>
