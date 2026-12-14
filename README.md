@@ -1,5 +1,40 @@
-# CardioAI — Explainable Heart Disease Classification
-Educational ML engineering portfolio project, not a medical device or heart attack predictor.
+<div align="center">
+
+# CardioAI | Explainable Machine Learning
+
+**End-to-end heart disease classification • ML engineering portfolio**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+Built by [Pavan Kumar](https://github.com/pavankumar982) · Computer Science Engineering graduate
+
+</div>
+
+> Educational ML engineering portfolio project, not a medical device or heart attack predictor.
+
+## Project at a glance
+
+An end-to-end classification application demonstrating data preprocessing, model selection, held-out evaluation, explainability, interactive dashboards and REST API inference.
+
+| Held-out accuracy | ROC-AUC | F1 | Recall |
+| :---: | :---: | :---: | :---: |
+| **88.59%** | **0.931** | **90.05%** | **93.14%** |
+
+918 dataset rows · 184 held-out samples · 6 documented automated tests passed. Metrics are dataset-specific, not clinical performance guarantees.
+
+![Interactive dashboard](screenshots/dashboard.png)
+
+## Engineering highlights
+
+- Leakage-aware preprocessing and stratified train/test splitting.
+- Five-fold cross-validation for model selection.
+- Reproducible training and serialized inference pipeline.
+- Streamlit interface and FastAPI service.
+- Feature sensitivity and permutation importance with documented limitations.
+- Automated core/API checks and optional Docker configuration.
 
 ## Windows quick start
 Install Python 3.11 from python.org (with the Python launcher). Extract the ZIP and double-click `run.bat`. Internet is needed to install dependencies. The script creates an isolated environment, retrains the model and opens Streamlit.
@@ -72,7 +107,6 @@ Fixes Altair alias shadowing, adds explicit chart sizing and model comparison la
       <b>Explainability</b>
       <img src="screenshots/explainability.png" width="100%">
     </td>
-  </tr>
   </tr>
   <tr>
     <td align="center">
